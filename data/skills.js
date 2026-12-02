@@ -1,7 +1,7 @@
 // ARQUIVO GERADO — não edite à mão. Edite data/skills.json e rode: node scripts/build-data.mjs
 window.SKILLS_DB = {
   "versao": "1.0.0",
-  "coletadoEm": "2026-11-16",
+  "coletadoEm": "2026-12-02",
   "fonteDados": "Estrelas, licenças e atividade são verificadas no GitHub a cada coleta; a linguagem é atualizada quando a API fornece esse dado. Descrições editoriais baseadas nos READMEs; a data da última coleta aparece em coletadoEm.",
   "categorias": [
     {
@@ -71,8 +71,8 @@ window.SKILLS_DB = {
       "nome": "Superpowers",
       "autor": "obra",
       "repo": "https://github.com/obra/superpowers",
-      "stars": 318325,
-      "atualizadoEm": "2026-11-03",
+      "stars": 331047,
+      "atualizadoEm": "2026-11-28",
       "licenca": "MIT",
       "linguagem": "Shell",
       "categorias": [
@@ -106,7 +106,7 @@ window.SKILLS_DB = {
         "programacao": "TDD e revisão embutidos no fluxo",
         "produtividade": "Planos viram execução em lote com menos idas e vindas"
       },
-      "instalacao": "No Claude Code: /plugin marketplace add obra/superpowers-marketplace e depois /plugin install superpowers@superpowers-marketplace",
+      "instalacao": "No Claude Code, execute /plugin install superpowers@claude-plugins-official. Se preferir o marketplace do autor, execute /plugin marketplace add obra/superpowers-marketplace e depois /plugin install superpowers@superpowers-marketplace.",
       "exemploUso": "Peça 'brainstorm: quero adicionar exportação de relatórios em PDF' — a skill conduz perguntas, gera uma spec, monta o plano de implementação e executa cada etapa com testes.",
       "promptInicial": "Utilize a Skill Superpowers para executar o planejamento e a implementação desta feature com TDD, começando pelo brainstorm da especificação. Analise o contexto completo do projeto antes de realizar alterações. Preserve as regras de negócio existentes, documente os problemas encontrados, explique as decisões tomadas e apresente o resultado de forma organizada. Não altere funcionalidades fora do escopo solicitado.",
       "recomendadoPara": [
@@ -126,8 +126,8 @@ window.SKILLS_DB = {
       "nome": "Agent Skills (oficial Anthropic)",
       "autor": "anthropics",
       "repo": "https://github.com/anthropics/skills",
-      "stars": 195668,
-      "atualizadoEm": "2026-11-14",
+      "stars": 203488,
+      "atualizadoEm": "2026-12-01",
       "licenca": "Apache-2.0 (maioria das skills)",
       "linguagem": "Python",
       "categorias": [
@@ -149,7 +149,10 @@ window.SKILLS_DB = {
         "claude-api",
         "frontend-design",
         "webapp-testing",
-        "internal-comms"
+        "internal-comms",
+        "doc-coauthoring",
+        "academy-guide",
+        "discernment-nudge"
       ],
       "destaque": true,
       "paraQueServe": "Repositório oficial da Anthropic com exemplos de skills para documentos Word, PowerPoint, Excel e PDF, criação visual, desenvolvimento, comunicação e construção de servidores MCP. Inclui também skill-creator e referências para criar skills próprias.",
@@ -161,14 +164,14 @@ window.SKILLS_DB = {
         "Pode ser instalado como plugin no Claude Code e também usado com Claude.ai e a API"
       ],
       "economiaTokens": "Cada skill usa progressive disclosure: o modelo carrega só o SKILL.md enxuto e busca scripts e referências apenas quando precisa, em vez de manter instruções gigantes no contexto o tempo todo.",
-      "qualidadeRespostas": "As skills de documentos incluem scripts e validações para formatos complexos. Na atualização de 14/11/2026, a Anthropic revisou as skills DOCX, PDF, PPTX e XLSX; a de PowerPoint também passou a documentar apresentações estruturadas e inclui extração de conteúdo por slide.",
+      "qualidadeRespostas": "As skills de documentos incluem instruções e validações para arquivos complexos. Doc Coauthoring orienta a revisão colaborativa de textos, e Discernment Nudge propõe perguntas para checar fatos e premissas da resposta.",
       "multiAgentes": "Skills são arquivos portáveis: o mesmo conjunto pode ser dado a vários agentes/subagentes para padronizar como todos geram documentos.",
       "melhorias": {
         "escrita": "Documentos corporativos com estrutura e formatação reais",
         "produtividade": "Entregáveis prontos sem conversão manual",
         "programacao": "claude-api, mcp-builder, webapp-testing e frontend-design orientam tarefas técnicas e visuais"
       },
-      "instalacao": "No Claude Code: /plugin marketplace add anthropics/skills. Para documentos, use /plugin install document-skills@anthropic-agent-skills; para exemplos de design, desenvolvimento e comunicação, use /plugin install example-skills@anthropic-agent-skills. No Claude.ai, abra Personalizar → Habilidades e ative as skills disponíveis; a execução de código e a criação de arquivos precisam estar habilitadas.",
+      "instalacao": "No Claude Code, execute /plugin marketplace add anthropics/skills. Abra /plugin para escolher entre document-skills, example-skills, claude-api, academy-guide e discernment-nudge. Para instalar o pacote de documentos diretamente, use /plugin install document-skills@anthropic-agent-skills. No Claude.ai, abra Personalizar → Habilidades para ver as opções disponíveis no seu plano.",
       "exemploUso": "'Transforme estas anotações em uma apresentação .pptx editável, com narrativa clara, layout consistente e dados revisados' — a skill pptx traz instruções e scripts para criar e conferir o arquivo.",
       "promptInicial": "Utilize a Skill docx (Agent Skills da Anthropic) para executar a geração deste documento formatado. Analise o contexto completo do projeto antes de realizar alterações. Preserve as regras de negócio existentes, documente os problemas encontrados, explique as decisões tomadas e apresente o resultado de forma organizada. Não altere funcionalidades fora do escopo solicitado.",
       "recomendadoPara": [
@@ -186,8 +189,8 @@ window.SKILLS_DB = {
       "nome": "Ruflo (ex Claude-Flow)",
       "autor": "ruvnet",
       "repo": "https://github.com/ruvnet/ruflo",
-      "stars": 81847,
-      "atualizadoEm": "2026-11-13",
+      "stars": 82774,
+      "atualizadoEm": "2026-12-02",
       "licenca": "MIT",
       "linguagem": "TypeScript",
       "categorias": [
@@ -237,8 +240,8 @@ window.SKILLS_DB = {
       "nome": "Context7",
       "autor": "upstash",
       "repo": "https://github.com/upstash/context7",
-      "stars": 64898,
-      "atualizadoEm": "2026-11-16",
+      "stars": 65787,
+      "atualizadoEm": "2026-12-02",
       "licenca": "MIT",
       "linguagem": "TypeScript",
       "categorias": [
@@ -289,8 +292,8 @@ window.SKILLS_DB = {
       "nome": "BMAD-METHOD",
       "autor": "bmad-code-org",
       "repo": "https://github.com/bmad-code-org/BMAD-METHOD",
-      "stars": 55413,
-      "atualizadoEm": "2026-11-12",
+      "stars": 56053,
+      "atualizadoEm": "2026-12-02",
       "licenca": "Ver repositório",
       "linguagem": "Python",
       "categorias": [
@@ -341,8 +344,8 @@ window.SKILLS_DB = {
       "nome": "Awesome Claude Code",
       "autor": "hesreallyhim",
       "repo": "https://github.com/hesreallyhim/awesome-claude-code",
-      "stars": 58124,
-      "atualizadoEm": "2026-11-16",
+      "stars": 59231,
+      "atualizadoEm": "2026-12-02",
       "licenca": "Ver repositório",
       "linguagem": "Python",
       "categorias": [
@@ -390,8 +393,8 @@ window.SKILLS_DB = {
       "nome": "Claude Cookbooks",
       "autor": "anthropics",
       "repo": "https://github.com/anthropics/claude-cookbooks",
-      "stars": 54752,
-      "atualizadoEm": "2026-11-04",
+      "stars": 55549,
+      "atualizadoEm": "2026-11-20",
       "licenca": "MIT",
       "linguagem": "Jupyter Notebook",
       "categorias": [
@@ -443,8 +446,8 @@ window.SKILLS_DB = {
       "nome": "Agents (wshobson)",
       "autor": "wshobson",
       "repo": "https://github.com/wshobson/agents",
-      "stars": 42573,
-      "atualizadoEm": "2026-11-09",
+      "stars": 43137,
+      "atualizadoEm": "2026-11-30",
       "licenca": "MIT",
       "linguagem": "Python",
       "categorias": [
@@ -497,7 +500,7 @@ window.SKILLS_DB = {
       "nome": "Prompt Engineering Interactive Tutorial",
       "autor": "anthropics",
       "repo": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
-      "stars": 39457,
+      "stars": 40141,
       "atualizadoEm": "2026-08-28",
       "licenca": "Ver repositório",
       "linguagem": "Jupyter Notebook",
@@ -547,8 +550,8 @@ window.SKILLS_DB = {
       "nome": "Claude Code Router",
       "autor": "musistudio",
       "repo": "https://github.com/musistudio/claude-code-router",
-      "stars": 38180,
-      "atualizadoEm": "2026-11-16",
+      "stars": 38454,
+      "atualizadoEm": "2026-11-21",
       "licenca": "MIT",
       "linguagem": "TypeScript",
       "categorias": [
@@ -595,8 +598,8 @@ window.SKILLS_DB = {
       "nome": "Claude Code Templates",
       "autor": "davila7",
       "repo": "https://github.com/davila7/claude-code-templates",
-      "stars": 33826,
-      "atualizadoEm": "2026-11-16",
+      "stars": 34685,
+      "atualizadoEm": "2026-12-02",
       "licenca": "MIT",
       "linguagem": "Python",
       "categorias": [
@@ -647,8 +650,8 @@ window.SKILLS_DB = {
       "nome": "Awesome Agent Skills",
       "autor": "VoltAgent",
       "repo": "https://github.com/VoltAgent/awesome-agent-skills",
-      "stars": 37230,
-      "atualizadoEm": "2026-11-15",
+      "stars": 37721,
+      "atualizadoEm": "2026-11-29",
       "licenca": "MIT",
       "linguagem": "—",
       "categorias": [
@@ -696,8 +699,8 @@ window.SKILLS_DB = {
       "nome": "Task Master",
       "autor": "eyaltoledano",
       "repo": "https://github.com/eyaltoledano/claude-task-master",
-      "stars": 28360,
-      "atualizadoEm": "2026-04-28",
+      "stars": 28593,
+      "atualizadoEm": "2026-12-02",
       "licenca": "MIT com Commons Clause",
       "linguagem": "JavaScript",
       "categorias": [
@@ -747,8 +750,8 @@ window.SKILLS_DB = {
       "nome": "SuperClaude Framework",
       "autor": "SuperClaude-Org",
       "repo": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
-      "stars": 23938,
-      "atualizadoEm": "2026-09-27",
+      "stars": 23979,
+      "atualizadoEm": "2026-11-27",
       "licenca": "MIT",
       "linguagem": "Python",
       "categorias": [
@@ -797,7 +800,7 @@ window.SKILLS_DB = {
       "nome": "Awesome Claude Code Subagents",
       "autor": "VoltAgent",
       "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
-      "stars": 26596,
+      "stars": 26885,
       "atualizadoEm": "2026-11-02",
       "licenca": "MIT",
       "linguagem": "Shell",
@@ -847,8 +850,8 @@ window.SKILLS_DB = {
       "nome": "Claude Skills (alirezarezvani)",
       "autor": "alirezarezvani",
       "repo": "https://github.com/alirezarezvani/claude-skills",
-      "stars": 29877,
-      "atualizadoEm": "2026-11-16",
+      "stars": 30802,
+      "atualizadoEm": "2026-12-02",
       "licenca": "MIT",
       "linguagem": "Python",
       "categorias": [
@@ -899,8 +902,8 @@ window.SKILLS_DB = {
       "nome": "n8n-MCP",
       "autor": "czlonkowski",
       "repo": "https://github.com/czlonkowski/n8n-mcp",
-      "stars": 23264,
-      "atualizadoEm": "2026-11-11",
+      "stars": 23335,
+      "atualizadoEm": "2026-11-30",
       "licenca": "MIT",
       "linguagem": "TypeScript",
       "categorias": [
@@ -947,9 +950,9 @@ window.SKILLS_DB = {
       "nome": "ccusage",
       "autor": "ccusage",
       "repo": "https://github.com/ccusage/ccusage",
-      "stars": 19449,
-      "atualizadoEm": "2026-11-16",
-      "licenca": "Ver repositório",
+      "stars": 19699,
+      "atualizadoEm": "2026-12-02",
+      "licenca": "MIT",
       "linguagem": "Rust",
       "categorias": [
         "tokens"
@@ -993,8 +996,8 @@ window.SKILLS_DB = {
       "nome": "Figma Context MCP (Framelink)",
       "autor": "GLips",
       "repo": "https://github.com/GLips/Figma-Context-MCP",
-      "stars": 16214,
-      "atualizadoEm": "2026-10-27",
+      "stars": 16360,
+      "atualizadoEm": "2026-11-15",
       "licenca": "MIT",
       "linguagem": "TypeScript",
       "categorias": [
@@ -1042,7 +1045,7 @@ window.SKILLS_DB = {
       "nome": "The Agency (Agency Agents)",
       "autor": "msitarzewski",
       "repo": "https://github.com/msitarzewski/agency-agents",
-      "stars": 168688,
+      "stars": 172681,
       "atualizadoEm": "2026-11-09",
       "licenca": "MIT",
       "linguagem": "Shell",
@@ -1094,8 +1097,8 @@ window.SKILLS_DB = {
       "nome": "Claude Context",
       "autor": "zilliztech",
       "repo": "https://github.com/zilliztech/claude-context",
-      "stars": 12695,
-      "atualizadoEm": "2026-11-12",
+      "stars": 12752,
+      "atualizadoEm": "2026-11-24",
       "licenca": "MIT",
       "linguagem": "TypeScript",
       "categorias": [
@@ -1146,7 +1149,7 @@ window.SKILLS_DB = {
       "nome": "Claude Code Usage Monitor",
       "autor": "Maciek-roboblog",
       "repo": "https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor",
-      "stars": 8801,
+      "stars": 8826,
       "atualizadoEm": "2026-07-05",
       "licenca": "MIT",
       "linguagem": "Python",
@@ -1192,7 +1195,7 @@ window.SKILLS_DB = {
       "nome": "Claude Code Security Review",
       "autor": "anthropics",
       "repo": "https://github.com/anthropics/claude-code-security-review",
-      "stars": 6926,
+      "stars": 7241,
       "atualizadoEm": "2026-02-11",
       "licenca": "MIT",
       "linguagem": "Python",
@@ -1241,7 +1244,7 @@ window.SKILLS_DB = {
       "nome": "Claude Code Workflows (OneRedOak)",
       "autor": "OneRedOak",
       "repo": "https://github.com/OneRedOak/claude-code-workflows",
-      "stars": 3923,
+      "stars": 3925,
       "atualizadoEm": "2026-10-09",
       "licenca": "MIT",
       "linguagem": "Markdown",
@@ -1291,8 +1294,8 @@ window.SKILLS_DB = {
       "nome": "Spec Kit (oficial GitHub)",
       "autor": "github",
       "repo": "https://github.com/github/spec-kit",
-      "stars": 150026,
-      "atualizadoEm": "2026-11-12",
+      "stars": 153433,
+      "atualizadoEm": "2026-12-02",
       "licenca": "MIT",
       "linguagem": "Python",
       "categorias": [
@@ -1343,7 +1346,7 @@ window.SKILLS_DB = {
       "nome": "TDD Guard",
       "autor": "nizos",
       "repo": "https://github.com/nizos/tdd-guard",
-      "stars": 2381,
+      "stars": 2399,
       "atualizadoEm": "2026-11-03",
       "licenca": "MIT",
       "linguagem": "TypeScript",
@@ -1393,7 +1396,7 @@ window.SKILLS_DB = {
       "nome": "Awesome Claude Skills",
       "autor": "travisvn",
       "repo": "https://github.com/travisvn/awesome-claude-skills",
-      "stars": 15839,
+      "stars": 15995,
       "atualizadoEm": "2026-04-28",
       "licenca": "Ver repositório",
       "linguagem": "—",
@@ -1442,8 +1445,8 @@ window.SKILLS_DB = {
       "nome": "Claude Plugins (diretório oficial)",
       "autor": "anthropics",
       "repo": "https://github.com/anthropics/claude-plugins-official",
-      "stars": 47423,
-      "atualizadoEm": "2026-11-14",
+      "stars": 48955,
+      "atualizadoEm": "2026-12-02",
       "licenca": "Apache-2.0",
       "linguagem": "Python",
       "categorias": [
@@ -1490,8 +1493,8 @@ window.SKILLS_DB = {
       "nome": "Knowledge Work Plugins (oficial Anthropic)",
       "autor": "anthropics",
       "repo": "https://github.com/anthropics/knowledge-work-plugins",
-      "stars": 36251,
-      "atualizadoEm": "2026-11-13",
+      "stars": 37517,
+      "atualizadoEm": "2026-12-02",
       "licenca": "Apache-2.0",
       "linguagem": "Python",
       "categorias": [
@@ -1542,8 +1545,8 @@ window.SKILLS_DB = {
       "nome": "Skills for Real Engineers (Matt Pocock)",
       "autor": "mattpocock",
       "repo": "https://github.com/mattpocock/skills",
-      "stars": 325623,
-      "atualizadoEm": "2026-11-12",
+      "stars": 337575,
+      "atualizadoEm": "2026-11-30",
       "licenca": "MIT",
       "linguagem": "Shell",
       "categorias": [
@@ -1590,8 +1593,8 @@ window.SKILLS_DB = {
       "nome": "Agent Skills (Addy Osmani)",
       "autor": "addyosmani",
       "repo": "https://github.com/addyosmani/agent-skills",
-      "stars": 118144,
-      "atualizadoEm": "2026-11-14",
+      "stars": 121976,
+      "atualizadoEm": "2026-11-24",
       "licenca": "MIT",
       "linguagem": "JavaScript",
       "categorias": [
@@ -1641,8 +1644,8 @@ window.SKILLS_DB = {
       "nome": "Scientific Agent Skills",
       "autor": "K-Dense-AI",
       "repo": "https://github.com/K-Dense-AI/scientific-agent-skills",
-      "stars": 57403,
-      "atualizadoEm": "2026-11-16",
+      "stars": 59278,
+      "atualizadoEm": "2026-11-30",
       "licenca": "MIT",
       "linguagem": "Python",
       "categorias": [
@@ -1689,8 +1692,8 @@ window.SKILLS_DB = {
       "nome": "Taste Skill",
       "autor": "Leonxlnx",
       "repo": "https://github.com/Leonxlnx/taste-skill",
-      "stars": 116558,
-      "atualizadoEm": "2026-11-08",
+      "stars": 124435,
+      "atualizadoEm": "2026-11-26",
       "licenca": "MIT",
       "linguagem": "JavaScript",
       "categorias": [
@@ -1735,8 +1738,8 @@ window.SKILLS_DB = {
       "nome": "UI UX Pro Max",
       "autor": "nextlevelbuilder",
       "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 150215,
-      "atualizadoEm": "2026-11-16",
+      "stars": 157310,
+      "atualizadoEm": "2026-12-02",
       "licenca": "MIT",
       "linguagem": "Python",
       "categorias": [
@@ -1783,8 +1786,8 @@ window.SKILLS_DB = {
       "nome": "Archify",
       "autor": "tt-a1i",
       "repo": "https://github.com/tt-a1i/archify",
-      "stars": 97025,
-      "atualizadoEm": "2026-11-15",
+      "stars": 102353,
+      "atualizadoEm": "2026-12-01",
       "licenca": "Apache-2.0",
       "linguagem": "JavaScript",
       "categorias": [
@@ -1831,8 +1834,8 @@ window.SKILLS_DB = {
       "nome": "Caveman",
       "autor": "JuliusBrussee",
       "repo": "https://github.com/JuliusBrussee/caveman",
-      "stars": 120621,
-      "atualizadoEm": "2026-11-16",
+      "stars": 124363,
+      "atualizadoEm": "2026-12-01",
       "licenca": "Apache-2.0",
       "linguagem": "Go",
       "categorias": [
@@ -1878,8 +1881,8 @@ window.SKILLS_DB = {
       "nome": "Humanizer",
       "autor": "blader",
       "repo": "https://github.com/blader/humanizer",
-      "stars": 69710,
-      "atualizadoEm": "2026-11-10",
+      "stars": 76132,
+      "atualizadoEm": "2026-11-19",
       "licenca": "MIT",
       "linguagem": "Python",
       "categorias": [
@@ -1924,8 +1927,8 @@ window.SKILLS_DB = {
       "nome": "SkillSpector (NVIDIA)",
       "autor": "NVIDIA",
       "repo": "https://github.com/NVIDIA/SkillSpector",
-      "stars": 26343,
-      "atualizadoEm": "2026-11-14",
+      "stars": 28537,
+      "atualizadoEm": "2026-12-02",
       "licenca": "Apache-2.0",
       "linguagem": "Python",
       "categorias": [
@@ -1971,8 +1974,8 @@ window.SKILLS_DB = {
       "nome": "Chrome DevTools MCP",
       "autor": "ChromeDevTools",
       "repo": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "stars": 57413,
-      "atualizadoEm": "2026-11-16",
+      "stars": 60164,
+      "atualizadoEm": "2026-12-02",
       "licenca": "Apache-2.0",
       "linguagem": "TypeScript",
       "categorias": [
@@ -2021,8 +2024,8 @@ window.SKILLS_DB = {
       "nome": "Marketing Skills (Corey Haines)",
       "autor": "coreyhaines31",
       "repo": "https://github.com/coreyhaines31/marketingskills",
-      "stars": 60697,
-      "atualizadoEm": "2026-11-11",
+      "stars": 63924,
+      "atualizadoEm": "2026-12-01",
       "licenca": "MIT",
       "linguagem": "JavaScript",
       "categorias": [
@@ -2071,8 +2074,8 @@ window.SKILLS_DB = {
       "nome": "Graphify",
       "autor": "Graphify-Labs",
       "repo": "https://github.com/Graphify-Labs/graphify",
-      "stars": 148734,
-      "atualizadoEm": "2026-11-15",
+      "stars": 156110,
+      "atualizadoEm": "2026-12-02",
       "licenca": "Apache-2.0",
       "linguagem": "Python",
       "categorias": [
@@ -2121,8 +2124,8 @@ window.SKILLS_DB = {
       "nome": "ECC",
       "autor": "affaan-m",
       "repo": "https://github.com/affaan-m/ECC",
-      "stars": 304162,
-      "atualizadoEm": "2026-11-09",
+      "stars": 314935,
+      "atualizadoEm": "2026-12-01",
       "licenca": "MIT",
       "linguagem": "JavaScript",
       "categorias": [
@@ -2172,8 +2175,8 @@ window.SKILLS_DB = {
       "nome": "Claude-Mem",
       "autor": "thedotmack",
       "repo": "https://github.com/thedotmack/claude-mem",
-      "stars": 117528,
-      "atualizadoEm": "2026-11-16",
+      "stars": 121301,
+      "atualizadoEm": "2026-12-02",
       "licenca": "Apache-2.0",
       "linguagem": "TypeScript",
       "categorias": [
@@ -2219,8 +2222,8 @@ window.SKILLS_DB = {
       "nome": "last30days",
       "autor": "mvanhorn",
       "repo": "https://github.com/mvanhorn/last30days-skill",
-      "stars": 67824,
-      "atualizadoEm": "2026-11-16",
+      "stars": 79301,
+      "atualizadoEm": "2026-12-02",
       "licenca": "MIT",
       "linguagem": "Python",
       "categorias": [
@@ -2266,8 +2269,8 @@ window.SKILLS_DB = {
       "nome": "i-have-adhd",
       "autor": "ayghri",
       "repo": "https://github.com/ayghri/i-have-adhd",
-      "stars": 61356,
-      "atualizadoEm": "2026-10-19",
+      "stars": 63482,
+      "atualizadoEm": "2026-12-01",
       "licenca": "MIT",
       "linguagem": "Python",
       "categorias": [
@@ -2312,10 +2315,10 @@ window.SKILLS_DB = {
       "nome": "Obsidian Skills",
       "autor": "obsidianmd",
       "repo": "https://github.com/obsidianmd/obsidian-skills",
-      "stars": 52897,
-      "atualizadoEm": "2026-11-11",
+      "stars": 55763,
+      "atualizadoEm": "2026-11-26",
       "licenca": "MIT",
-      "linguagem": "—",
+      "linguagem": "Shell",
       "categorias": [
         "documentacao",
         "escrita"
@@ -2359,8 +2362,8 @@ window.SKILLS_DB = {
       "nome": "Claude HUD",
       "autor": "jarrodwatts",
       "repo": "https://github.com/jarrodwatts/claude-hud",
-      "stars": 29216,
-      "atualizadoEm": "2026-11-10",
+      "stars": 29346,
+      "atualizadoEm": "2026-12-01",
       "licenca": "MIT",
       "linguagem": "JavaScript",
       "categorias": [
@@ -2404,8 +2407,8 @@ window.SKILLS_DB = {
       "nome": "Planning with Files",
       "autor": "OthmanAdi",
       "repo": "https://github.com/OthmanAdi/planning-with-files",
-      "stars": 28091,
-      "atualizadoEm": "2026-11-11",
+      "stars": 28325,
+      "atualizadoEm": "2026-11-28",
       "licenca": "MIT",
       "linguagem": "Shell",
       "categorias": [
@@ -2451,7 +2454,7 @@ window.SKILLS_DB = {
       "nome": "PM Skills (gestão de produto)",
       "autor": "phuryn",
       "repo": "https://github.com/phuryn/pm-skills",
-      "stars": 28038,
+      "stars": 28460,
       "atualizadoEm": "2026-11-08",
       "licenca": "MIT",
       "linguagem": "—",
@@ -2499,8 +2502,8 @@ window.SKILLS_DB = {
       "nome": "Ponytail",
       "autor": "DietrichGebert",
       "repo": "https://github.com/DietrichGebert/ponytail",
-      "stars": 191812,
-      "atualizadoEm": "2026-10-29",
+      "stars": 203361,
+      "atualizadoEm": "2026-11-22",
       "licenca": "MIT",
       "linguagem": "JavaScript",
       "categorias": [
@@ -2548,8 +2551,8 @@ window.SKILLS_DB = {
       "nome": "Trail of Bits Skills",
       "autor": "trailofbits",
       "repo": "https://github.com/trailofbits/skills",
-      "stars": 8227,
-      "atualizadoEm": "2026-11-12",
+      "stars": 8599,
+      "atualizadoEm": "2026-12-02",
       "licenca": "CC-BY-SA-4.0",
       "linguagem": "Python",
       "categorias": [
@@ -2596,8 +2599,8 @@ window.SKILLS_DB = {
       "nome": "Claude for Financial Services (oficial Anthropic)",
       "autor": "anthropics",
       "repo": "https://github.com/anthropics/financial-services",
-      "stars": 41339,
-      "atualizadoEm": "2026-11-12",
+      "stars": 41644,
+      "atualizadoEm": "2026-11-30",
       "licenca": "Apache-2.0",
       "linguagem": "Python",
       "categorias": [
@@ -2644,8 +2647,8 @@ window.SKILLS_DB = {
       "nome": "Academic Research Skills",
       "autor": "Imbad0202",
       "repo": "https://github.com/Imbad0202/academic-research-skills",
-      "stars": 57102,
-      "atualizadoEm": "2026-11-15",
+      "stars": 59377,
+      "atualizadoEm": "2026-12-02",
       "licenca": "CC-BY-NC-4.0",
       "linguagem": "Python",
       "categorias": [
@@ -2691,8 +2694,8 @@ window.SKILLS_DB = {
       "nome": "GitHub MCP Server (oficial)",
       "autor": "github",
       "repo": "https://github.com/github/github-mcp-server",
-      "stars": 34519,
-      "atualizadoEm": "2026-11-13",
+      "stars": 34916,
+      "atualizadoEm": "2026-12-02",
       "licenca": "MIT",
       "linguagem": "Go",
       "categorias": [
@@ -2734,6 +2737,391 @@ window.SKILLS_DB = {
         "automacao",
         "revisao"
       ]
+    },
+    {
+      "id": "gstack",
+      "nome": "GStack",
+      "autor": "garrytan",
+      "repo": "https://github.com/garrytan/gstack",
+      "stars": 143239,
+      "atualizadoEm": "2026-12-02",
+      "licenca": "MIT",
+      "linguagem": "TypeScript",
+      "categorias": [
+        "programacao",
+        "testes",
+        "planejamento"
+      ],
+      "tags": [
+        "code-review",
+        "qa",
+        "revisao-de-diff",
+        "pull-request"
+      ],
+      "destaque": true,
+      "tipo": "colecao",
+      "facilidade": "medio",
+      "paraQueServe": "Conjunto de skills para discutir uma proposta técnica, revisar um diff e fazer QA em uma aplicação no navegador.",
+      "quandoUsar": "Quando uma mudança relevante precisa de revisão e evidências de que os principais fluxos continuam funcionando.",
+      "beneficios": [
+        "Discussão de escopo com /office-hours",
+        "Revisão do diff com /review",
+        "Validação de fluxos com /qa"
+      ],
+      "qualidadeRespostas": "A revisão combina leitura do diff com a possibilidade de reproduzir problemas em um ambiente de teste.",
+      "melhorias": {
+        "produtividade": "Revisão de mudanças e verificação de fluxos antes da entrega."
+      },
+      "instalacao": "No Claude Code, execute /plugin marketplace add garrytan/gstack e depois /plugin install gstack@gstack. Consulte o README para os requisitos locais.",
+      "exemploUso": "Revise este diff e faça QA do fluxo de cadastro no ambiente de teste.",
+      "promptInicial": "Use o GStack para revisar o diff e validar o fluxo alterado em ambiente de teste. Aponte os riscos por ordem de prioridade, registre as evidências e apresente os próximos passos antes de alterar código ou abrir um PR.",
+      "recomendadoPara": [
+        "revisao",
+        "testes",
+        "planejamento"
+      ]
+    },
+    {
+      "id": "impeccable",
+      "nome": "Impeccable",
+      "autor": "pbakaus",
+      "repo": "https://github.com/pbakaus/impeccable",
+      "stars": 120679,
+      "atualizadoEm": "2026-12-02",
+      "licenca": "Apache-2.0",
+      "linguagem": "Rust",
+      "categorias": [
+        "design",
+        "programacao"
+      ],
+      "tags": [
+        "critica-visual",
+        "design-system",
+        "acessibilidade",
+        "tipografia"
+      ],
+      "destaque": true,
+      "tipo": "skill",
+      "facilidade": "medio",
+      "paraQueServe": "Skill de design para criticar, auditar e refinar interfaces, com comandos para trabalhar hierarquia visual, densidade e acabamento.",
+      "quandoUsar": "Quando uma interface já funciona e precisa de uma revisão visual com mudanças específicas e priorizadas.",
+      "beneficios": [
+        "Crítica visual guiada",
+        "Revisão de tipografia e espaçamento",
+        "Opção de rodar o detector do projeto em arquivos de interface"
+      ],
+      "qualidadeRespostas": "Dá critérios concretos para revisar legibilidade, hierarquia e consistência visual.",
+      "melhorias": {
+        "produtividade": "Crítica visual e refinamento de interfaces existentes."
+      },
+      "instalacao": "No Claude Code, execute /plugin marketplace add pbakaus/impeccable. Depois abra /plugin e selecione Impeccable.",
+      "exemploUso": "Faça uma crítica visual desta tela de configurações e proponha três ajustes de maior impacto.",
+      "promptInicial": "Use Impeccable para revisar esta interface. Avalie hierarquia, contraste, legibilidade e consistência com o design existente. Priorize os problemas observados e proponha ajustes que preservem os fluxos atuais.",
+      "recomendadoPara": [
+        "design",
+        "frontend",
+        "revisao"
+      ]
+    },
+    {
+      "id": "vercel-agent-skills",
+      "nome": "Vercel Agent Skills (oficial)",
+      "autor": "vercel-labs",
+      "repo": "https://github.com/vercel-labs/agent-skills",
+      "stars": 35336,
+      "atualizadoEm": "2026-11-20",
+      "licenca": "Ver repositório",
+      "linguagem": "JavaScript",
+      "categorias": [
+        "programacao",
+        "design",
+        "documentacao"
+      ],
+      "tags": [
+        "oficial",
+        "react",
+        "nextjs",
+        "react-native",
+        "expo",
+        "acessibilidade",
+        "performance"
+      ],
+      "destaque": true,
+      "tipo": "colecao",
+      "facilidade": "medio",
+      "paraQueServe": "Coleção oficial da Vercel com boas práticas para React, Next.js e React Native, revisão de acessibilidade e padrões de composição de componentes.",
+      "quandoUsar": "Quando você precisa revisar desempenho em React ou Next.js, melhorar um app React Native ou checar a interface contra as diretrizes da Vercel.",
+      "beneficios": [
+        "Regras de desempenho para React e Next.js",
+        "Orientações para React Native e Expo",
+        "Diretrizes de acessibilidade e padrões de composição"
+      ],
+      "qualidadeRespostas": "Ajuda a distinguir gargalos relevantes, como cadeias de requisições e pacotes grandes, de ajustes de baixo impacto.",
+      "melhorias": {
+        "produtividade": "Revisões de desempenho e arquitetura de componentes."
+      },
+      "instalacao": "No terminal, na pasta do projeto, rode npx skills add vercel-labs/agent-skills -a claude-code e escolha as skills necessárias.",
+      "exemploUso": "Revise este componente Next.js com react-best-practices e priorize as melhorias de carregamento.",
+      "promptInicial": "Use a skill da Vercel compatível com a stack deste projeto. Revise os componentes indicados, explique o impacto de cada problema e sugira mudanças proporcionais, com uma forma de conferir o resultado.",
+      "recomendadoPara": [
+        "frontend",
+        "mobile",
+        "design",
+        "qualidade"
+      ]
+    },
+    {
+      "id": "agent-browser",
+      "nome": "Agent Browser (Vercel)",
+      "autor": "vercel-labs",
+      "repo": "https://github.com/vercel-labs/agent-browser",
+      "stars": 55081,
+      "atualizadoEm": "2026-12-02",
+      "licenca": "Apache-2.0",
+      "linguagem": "Rust",
+      "categorias": [
+        "testes",
+        "automacao"
+      ],
+      "tags": [
+        "navegador",
+        "qa",
+        "e2e",
+        "acessibilidade",
+        "capturas-de-tela"
+      ],
+      "destaque": true,
+      "tipo": "ferramenta",
+      "facilidade": "tecnico",
+      "paraQueServe": "CLI de automação no navegador com uma skill para agentes. Permite navegar, preencher formulários, ler estados da página e capturar evidências.",
+      "quandoUsar": "Quando você precisa percorrer fluxos de um site seu, reproduzir um bug de interface ou documentar o resultado de QA.",
+      "beneficios": [
+        "Interação com formulários e navegação",
+        "Snapshots por referências de elementos",
+        "Capturas de tela para documentar o resultado"
+      ],
+      "economiaTokens": "Os snapshots textuais podem limitar o contexto aos elementos necessários para o próximo passo.",
+      "qualidadeRespostas": "A recomendação pode se basear no estado observado da página, incluindo mensagens de validação.",
+      "melhorias": {
+        "produtividade": "Validação de fluxos web e coleta de evidências no navegador."
+      },
+      "instalacao": "No terminal, execute npm install -g agent-browser e depois agent-browser install para baixar o navegador. Na pasta do projeto, rode npx skills add vercel-labs/agent-browser -a claude-code.",
+      "exemploUso": "No ambiente de teste, preencha o formulário com dados fictícios e capture a mensagem de validação.",
+      "promptInicial": "Use Agent Browser para validar este fluxo no ambiente de teste com dados fictícios. Registre os passos executados, os resultados esperados e observados e as evidências relevantes.",
+      "recomendadoPara": [
+        "testes",
+        "automacao",
+        "frontend"
+      ]
+    },
+    {
+      "id": "emil-design-skills",
+      "nome": "Emil Kowalski Skills",
+      "autor": "emilkowalski",
+      "repo": "https://github.com/emilkowalski/skills",
+      "stars": 62044,
+      "atualizadoEm": "2026-11-29",
+      "licenca": "MIT",
+      "linguagem": "Markdown",
+      "categorias": [
+        "design",
+        "programacao"
+      ],
+      "tags": [
+        "animacao",
+        "microinteracoes",
+        "gestos",
+        "react-native",
+        "expo"
+      ],
+      "destaque": false,
+      "tipo": "colecao",
+      "facilidade": "medio",
+      "paraQueServe": "Coleção focada em animações, microinterações e gestos para interfaces web e mobile.",
+      "quandoUsar": "Quando menus, painéis ou transições estão abruptos ou quando uma interface precisa de feedback visual mais claro.",
+      "beneficios": [
+        "Revisão de tempos e curvas",
+        "Orientações de gestos e animações no Expo",
+        "Critérios para respeitar preferências de movimento reduzido"
+      ],
+      "qualidadeRespostas": "Os critérios ajudam a avaliar se duração, curva e movimento combinam com o tipo de interação.",
+      "melhorias": {
+        "produtividade": "Transições e gestos mais consistentes."
+      },
+      "instalacao": "No Claude Code, execute /plugin marketplace add emilkowalski/skills e depois /plugin install emil@emilkowalski.",
+      "exemploUso": "Use /emil:review-animations para revisar a abertura do menu e a transição do modal.",
+      "promptInicial": "Use as skills de animação do Emil para revisar as interações indicadas. Avalie tempo, curva, desempenho e movimento reduzido. Sugira mudanças que tornem a interface mais clara.",
+      "recomendadoPara": [
+        "design",
+        "frontend",
+        "mobile",
+        "animacao"
+      ]
+    },
+    {
+      "id": "hallmark",
+      "nome": "Hallmark",
+      "autor": "Nutlope",
+      "repo": "https://github.com/Nutlope/hallmark",
+      "stars": 64747,
+      "atualizadoEm": "2026-11-11",
+      "licenca": "MIT",
+      "linguagem": "CSS",
+      "categorias": [
+        "design"
+      ],
+      "tags": [
+        "direcao-de-arte",
+        "landing-page",
+        "tipografia",
+        "critica-visual"
+      ],
+      "destaque": false,
+      "tipo": "skill",
+      "facilidade": "medio",
+      "paraQueServe": "Skill para criar interfaces web com direção visual consistente, com referências de temas e ferramentas de revisão do layout.",
+      "quandoUsar": "Quando você quer construir uma landing page ou melhorar a identidade visual de uma página já existente.",
+      "beneficios": [
+        "Referências para explorar estilos web",
+        "Revisão de tipografia e composição",
+        "Ferramentas para conferir o resultado renderizado"
+      ],
+      "qualidadeRespostas": "Torna a direção visual revisável a partir de critérios como hierarquia, densidade e uso de imagens.",
+      "melhorias": {
+        "produtividade": "Direção visual para páginas e interfaces."
+      },
+      "instalacao": "No Claude Code, execute /plugin marketplace add nutlope/hallmark e depois /plugin install hallmark@hallmark.",
+      "exemploUso": "Crie a direção visual de uma página de portfólio, com foco no trabalho e leitura em telas pequenas.",
+      "promptInicial": "Use Hallmark para propor uma direção visual para esta página. Defina hierarquia, tipografia e uso de imagens de acordo com o público. Preserve o conteúdo e verifique legibilidade e layout em telas pequenas.",
+      "recomendadoPara": [
+        "design",
+        "frontend",
+        "landing"
+      ]
+    },
+    {
+      "id": "frontend-slides",
+      "nome": "Frontend Slides",
+      "autor": "zarazhangrui",
+      "repo": "https://github.com/zarazhangrui/frontend-slides",
+      "stars": 33453,
+      "atualizadoEm": "2026-06-23",
+      "licenca": "MIT",
+      "linguagem": "JavaScript",
+      "categorias": [
+        "escrita",
+        "design"
+      ],
+      "tags": [
+        "apresentacoes-web",
+        "slides",
+        "html",
+        "pptx"
+      ],
+      "destaque": false,
+      "tipo": "skill",
+      "facilidade": "medio",
+      "paraQueServe": "Cria apresentações em HTML que abrem no navegador ou converte uma apresentação PowerPoint para a web.",
+      "quandoUsar": "Quando a apresentação precisa ser compartilhada como uma página HTML ou exibida diretamente no navegador.",
+      "beneficios": [
+        "Apresentações em HTML com CSS e JavaScript embutidos",
+        "Prévia de estilos para escolher a direção visual",
+        "Conversão de conteúdo existente em PowerPoint"
+      ],
+      "qualidadeRespostas": "A escolha visual pode ser avaliada em prévias antes de formatar todos os slides.",
+      "melhorias": {
+        "produtividade": "Apresentações em HTML a partir de um roteiro ou deck existente."
+      },
+      "instalacao": "No Claude Code, execute /plugin marketplace add https://github.com/zarazhangrui/frontend-slides e depois /plugin install frontend-slides@frontend-slides.",
+      "exemploUso": "Transforme o roteiro desta apresentação em slides HTML para abrir no navegador.",
+      "promptInicial": "Use Frontend Slides para montar uma apresentação HTML a partir deste material. Organize a narrativa em uma mensagem por slide, use um estilo consistente e confira o layout e a navegação por teclado.",
+      "recomendadoPara": [
+        "conteudo",
+        "apresentacao-web"
+      ]
+    },
+    {
+      "id": "remotion-skills",
+      "nome": "Remotion Agent Skills (oficial)",
+      "autor": "remotion-dev",
+      "repo": "https://github.com/remotion-dev/skills",
+      "stars": 8604,
+      "atualizadoEm": "2026-11-30",
+      "licenca": "Ver repositório",
+      "linguagem": "TypeScript",
+      "categorias": [
+        "design",
+        "escrita",
+        "programacao"
+      ],
+      "tags": [
+        "oficial",
+        "video",
+        "remotion",
+        "legendas",
+        "react"
+      ],
+      "destaque": false,
+      "tipo": "colecao",
+      "facilidade": "medio",
+      "paraQueServe": "Skills oficiais do Remotion para criar, editar e renderizar vídeos programáticos com React, incluindo composição, tipografia e legendas.",
+      "quandoUsar": "Quando você precisa gerar vídeo a partir de código, como uma demonstração de produto com cenas reaproveitáveis.",
+      "beneficios": [
+        "Boas práticas para composições e animações",
+        "Skills específicas para legendas e renderização",
+        "Fluxo de prévia no Remotion Studio"
+      ],
+      "qualidadeRespostas": "Orientações por tarefa ajudam a manter duração, proporção e sincronização consistentes entre as cenas.",
+      "melhorias": {
+        "produtividade": "Composições de vídeo reutilizáveis com React."
+      },
+      "instalacao": "No terminal, na pasta do projeto, rode npx skills add remotion-dev/skills --skill remotion-best-practices -a claude-code.",
+      "exemploUso": "Monte uma composição de 30 segundos para demonstrar o produto, com legendas e três cenas.",
+      "promptInicial": "Use remotion-best-practices para estruturar este vídeo. Defina a duração das cenas, a proporção e os pontos de entrada de texto e mídia. Prepare a composição para ser revisada no Remotion Studio.",
+      "recomendadoPara": [
+        "video",
+        "conteudo"
+      ]
+    },
+    {
+      "id": "find-skills",
+      "nome": "Find Skills (Vercel)",
+      "autor": "vercel-labs",
+      "repo": "https://github.com/vercel-labs/skills",
+      "stars": 41870,
+      "atualizadoEm": "2026-12-02",
+      "licenca": "MIT",
+      "linguagem": "TypeScript",
+      "categorias": [
+        "pesquisa"
+      ],
+      "tags": [
+        "oficial",
+        "descoberta-de-skills",
+        "skills-sh",
+        "cli"
+      ],
+      "destaque": false,
+      "tipo": "skill",
+      "facilidade": "medio",
+      "paraQueServe": "Skill do ecossistema skills.sh para procurar extensões de agentes adequadas a uma tarefa, com links para os repositórios de origem.",
+      "quandoUsar": "Quando você tem uma tarefa específica e quer comparar as skills compatíveis antes de escolher uma.",
+      "beneficios": [
+        "Pesquisa por tarefa e domínio",
+        "Busca pelo CLI do skills.sh",
+        "Links para conferir a origem e a compatibilidade"
+      ],
+      "qualidadeRespostas": "Ajuda a comparar candidatos pelo escopo e pelo agente que você usa.",
+      "melhorias": {
+        "produtividade": "Descoberta de skills para tarefas específicas."
+      },
+      "instalacao": "No terminal, na pasta do projeto, rode npx skills add vercel-labs/skills --skill find-skills -a claude-code.",
+      "exemploUso": "Encontre skills compatíveis com Claude Code para revisar acessibilidade em React.",
+      "promptInicial": "Use Find Skills para localizar até três skills compatíveis com Claude Code para esta tarefa. Compare o escopo e a fonte de cada uma e aguarde minha escolha antes de instalar.",
+      "recomendadoPara": [
+        "descoberta-de-skills",
+        "pesquisa"
+      ]
     }
   ],
   "tipos": {
@@ -2756,5 +3144,5 @@ window.SKILLS_DB = {
       "ajuda": "Precisa configurar ambiente, chaves de API ou integração contínua."
     }
   },
-  "linksVerificadosEm": "2026-11-16"
+  "linksVerificadosEm": "2026-12-02"
 };
