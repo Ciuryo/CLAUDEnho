@@ -761,7 +761,7 @@
       id: 'design', categoria: 'design', titulo: 'Interface, UX e design', icone: '◐', base: false, ordemAdocao: 8,
       gatilhos: ['frontend', 'front-end', 'ui', 'ux', 'design', 'figma', 'tela', 'interface', 'mobile', 'app', 'react', 'vue', 'angular', 'landing', 'site', 'visual'],
       motivo: 'Ajuda a criar e revisar interfaces, da direção visual ao comportamento dos componentes.',
-      skills: ['figma-context-mcp', 'ui-ux-pro-max', 'taste-skill', 'oneredoak-workflows', 'impeccable', 'vercel-agent-skills', 'emil-design-skills', 'hallmark', 'agency-agents']
+      skills: ['figma-context-mcp', 'ui-ux-pro-max', 'taste-skill', 'oneredoak-workflows', 'impeccable', 'vercel-agent-skills', 'emil-design-skills', 'hallmark', 'agency-agents', 'stitch-design-skills']
     },
     {
       id: 'automacao', categoria: 'automacao', titulo: 'Automação e integrações', icone: '⚙', base: false, ordemAdocao: 9,
@@ -773,7 +773,7 @@
       id: 'pesquisa', categoria: 'pesquisa', titulo: 'Pesquisa e análise de dados', icone: '◈', base: false, ordemAdocao: 10,
       gatilhos: ['dados', 'analise', 'rag', 'busca', 'dashboard', 'relatorio', 'pdf', 'ia', 'llm', 'machine learning', 'bi', 'pesquisa', 'tendencia', 'concorren', 'mercado'],
       motivo: 'Pesquisa do que está acontecendo agora, padrões prontos de RAG e análise de documentos.',
-      skills: ['claude-cookbooks', 'last30days', 'scientific-agent-skills', 'claude-financial-services', 'claude-context', 'awesome-claude-code', 'find-skills']
+      skills: ['claude-cookbooks', 'last30days', 'scientific-agent-skills', 'claude-financial-services', 'claude-context', 'awesome-claude-code', 'find-skills', 'agent-reach']
     },
     {
       id: 'academica', categoria: 'pesquisa', titulo: 'Pesquisa acadêmica', icone: '🎓', base: false, ordemAdocao: 11,
@@ -791,7 +791,7 @@
       id: 'escrita', categoria: 'escrita', titulo: 'Escrita e comunicação', icone: '✎', base: false, ordemAdocao: 13,
       gatilhos: ['escrita', 'conteudo', 'marketing', 'relatorio', 'documento', 'apresentacao', 'blog', 'email', 'proposta', 'texto', 'redacao', 'copy', 'seo', 'vendas'],
       motivo: 'Documentos e conteúdo profissionais gerados como arquivos reais.',
-      skills: ['knowledge-work-plugins', 'humanizer', 'anthropic-skills', 'marketingskills', 'obsidian-skills', 'academic-research-skills', 'alireza-claude-skills', 'frontend-slides', 'remotion-skills']
+      skills: ['knowledge-work-plugins', 'humanizer', 'anthropic-skills', 'marketingskills', 'obsidian-skills', 'academic-research-skills', 'alireza-claude-skills', 'frontend-slides', 'remotion-skills', 'hyperframes']
     }
   ];
 
@@ -851,7 +851,11 @@
     { label: 'QA no navegador', termos: ['qa', 'teste no navegador', 'testes no navegador', 'fluxo no navegador'], areas: ['testes'], perfis: ['testes'], tags: ['qa', 'navegador'] },
     { label: 'Revisão de código', termos: ['revisao de codigo', 'revisar codigo', 'revisar diff', 'code review'], areas: ['programacao'], perfis: ['revisao'], tags: ['code-review', 'revisao-de-diff'] },
     { label: 'Apresentação na web', termos: ['slides html', 'slides em html', 'apresentacao web', 'apresentacao em html'], areas: ['escrita'], perfis: ['apresentacao-web'], tags: ['apresentacoes-web', 'slides'] },
-    { label: 'Vídeo programático', termos: ['remotion', 'video com react', 'video programatico', 'renderizar video'], areas: ['escrita'], perfis: ['video'], tags: ['remotion', 'video'] },
+    { label: 'Vídeo programático', termos: ['video programatico', 'renderizar video'], areas: ['escrita'], perfis: ['video'], tags: ['video'] },
+    { label: 'Vídeo com React', termos: ['remotion', 'video com react'], areas: ['escrita'], perfis: ['video'], tags: ['remotion', 'video'] },
+    { label: 'Vídeo com HTML', termos: ['hyperframes', 'video com html', 'video em html', 'motion graphics'], areas: ['escrita'], perfis: ['video', 'video-html'], tags: ['hyperframes', 'video-html'] },
+    { label: 'Protótipos no Stitch', termos: ['google stitch', 'stitch', 'design.md', 'prototipo de interface'], areas: ['design'], perfis: ['stitch', 'prototipo-de-interface'], tags: ['google-stitch', 'design-md'] },
+    { label: 'Pesquisa em fontes da web', termos: ['agent reach', 'agent-reach', 'pesquisa web', 'pesquisa na web', 'legendas do youtube', 'transcricao de video', 'transcricoes de videos', 'rss'], areas: ['pesquisa'], perfis: ['pesquisa-web'], tags: ['pesquisa-web', 'transcricoes'] },
     { label: 'Descoberta de skills', termos: ['encontrar skills', 'procurar skills', 'buscar skills', 'skills.sh', 'find-skills'], areas: ['pesquisa'], perfis: ['descoberta-de-skills'], tags: ['skills-sh', 'descoberta-de-skills'] }
   ];
 
@@ -864,7 +868,8 @@
     custo: 'custo e tokens', produtividade: 'produtividade', legado: 'código legado', monorepo: 'monorepo',
     documentacao: 'documentação', multiagentes: 'múltiplos agentes', time: 'equipe',
     animacao: 'animação', 'apresentacao-web': 'apresentação na web', video: 'vídeo',
-    'descoberta-de-skills': 'descoberta de skills'
+    'descoberta-de-skills': 'descoberta de skills', 'video-html': 'vídeo com HTML', stitch: 'Google Stitch',
+    'prototipo-de-interface': 'protótipo de interface', 'pesquisa-web': 'pesquisa na web'
   };
 
   var TERMOS_SOFTWARE = ['software', 'saas', 'sistema', 'site', 'website', 'webapp', 'aplicativo', 'app', 'mobile', 'frontend', 'front-end', 'front end', 'backend', 'back-end', 'back end', 'api', 'codigo', 'programacao', 'desenvolver', 'desenvolvendo', 'desenvolvimento', 'aplicacao', 'repositorio', 'node.js', 'node', 'python', 'javascript', 'typescript', 'java', 'c#', '.net', 'docker', 'react', 'vue', 'banco de dados'];
@@ -958,16 +963,6 @@
     return { contexto: contexto, pareceSoftware: contexto.pareceSoftware,
       primarias: grupos.slice(0, MAX_PRIMARIAS), secundarias: grupos.slice(MAX_PRIMARIAS), todos: grupos };
   }
-
-  var ROTULOS_PERFIL = {
-    saas: 'SaaS', frontend: 'frontend', backend: 'backend', api: 'API', mobile: 'mobile', design: 'design',
-    mvp: 'MVP', startup: 'produto novo', planejamento: 'planejamento', testes: 'testes', qualidade: 'qualidade',
-    revisao: 'revisão de código', seguranca: 'segurança', auditoria: 'auditoria', integracao: 'integrações',
-    automacao: 'automação', 'no-code': 'no-code', dados: 'dados', ia: 'IA', pesquisa: 'pesquisa',
-    academico: 'pesquisa acadêmica', conteudo: 'conteúdo', escritorio: 'documentos', contexto: 'contexto',
-    custo: 'custo e tokens', produtividade: 'produtividade', legado: 'código legado', monorepo: 'monorepo',
-    documentacao: 'documentação', multiagentes: 'múltiplos agentes', time: 'equipe'
-  };
 
   function encaixeSkill(skill, grupo) {
     var saida = [];
